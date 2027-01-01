@@ -24,7 +24,7 @@ Run them with any Python on PATH (needs `pymupdf`, `Pillow`, `matplotlib`):
 | `link_robots.py` | Links every robot in `robot-lists.md` to its The Blue Alliance page for the season. Safe to run again; `--check` only reports missing links. |
 | `meta_tables.py` | Builds the count and robot tables of a season `meta.md` from `data/meta_robots_<year>.csv`. `--check` only tests that the page is up to date. |
 | `climb_record.py` | Counts how often each robot climbed, from The Blue Alliance match pages. `--year <year> <teams>`. |
-| `md_viewer.py` | Shows the library in a browser. Uses `md_viewer.html`. Start it with `restart_web_browser.bat` on Windows or `start_browser.command` on a Mac (not tested on a Mac). |
+| `md_viewer.py` | Shows the library in a browser. Uses `md_viewer.html`. Start it with `restart_web_browser.bat` on Windows or `start_mac_browser.command` on a Mac. |
 | `check_robot_links.py` | Checks every web link in `top-robots.md`: 3 or more local, credited pictures per robot (2005-2019 may have fewer, but must say when there are none), web pages load, Onshape documents open without a login. Lists GrabCAD links to open by hand. `--season <slug>` for one season. |
 | `update_human_player.py` | Writes the `## Human Player` section for every season from the canonical `hp-<year>.txt` files kept next to it. For a single season edit the `hp-<year>.txt` file and re-run it. |
 | `update_summary_index.py` | Sets the game-summary column in `seasons/summary.md` from which seasons have a `game-summary.md`. |

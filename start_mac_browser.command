@@ -3,8 +3,8 @@
 # Close the Terminal window, or press Control-C in it, to stop the viewer.
 # It never stops other programs: if port 8787 is taken, the viewer uses the next free port.
 #
-# First time only, allow it to run:  chmod +x start_browser.command
-# Then double-click it in Finder, or run:  ./start_browser.command [folder]
+# First time only, allow it to run:  chmod +x start_mac_browser.command
+# Then double-click it in Finder, or run:  ./start_mac_browser.command [folder]
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)" || exit 1
 viewer="agents/scripts/md_viewer.py"

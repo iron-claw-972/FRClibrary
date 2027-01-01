@@ -53,7 +53,7 @@ Go straight to a season:
 The pages are Markdown files, so they can be read on GitHub. To read them on your own computer:
 
 - **Windows:** double-click `restart_web_browser.bat`
-- **Mac:** open `start_browser.command` (not tested on a Mac yet)
+- **Mac:** open `start_mac_browser.command`
 
 Both need Python 3 and internet access.
 
