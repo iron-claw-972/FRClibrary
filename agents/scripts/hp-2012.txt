@@ -1,0 +1,5 @@
+- **Scoring:** possible but unlikely. The Inbounder may throw Basketballs over the Inbound Station in the final 30 s (G32), and the Q&A confirms that any ball through a rim scores. The alliance's own hoops are at the far end of the 648 in. Court, so the throw is mainly a way to send balls down the field (our reading).
+- **Feeding the robots:** during Teleop, Inbounders pass balls through the Inbound Slot at any time (G32). The slot is 13 in. tall and about 51 in. wide, with its lower edge 37 in. above the floor. Dropping a ball straight into a waiting robot is not prohibited (Q&A).
+- **Where the balls come from:** balls scored in the hoops above the Alliance Station drop into its Corral. Those are the opponent's hoops, so each opponent basket gives your Inbounders a ball.
+- Each Inbounder may hold 2 balls and must clear the Corral immediately (G31).
+- Players may not touch Basketballs during Hybrid (G18).

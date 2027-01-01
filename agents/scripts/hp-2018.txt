@@ -1,0 +1,4 @@
+- **Scoring:** yes. HUMAN PLAYERS score 5 points for each POWER CUBE they place in the VAULT, up to 9 CUBES filling the three columns (45 points). Robots must first deliver those CUBES through the EXCHANGE.
+- They also press the buttons that play FORCE, BOOST and LEVITATE. The timing matters: a well-timed FORCE or BOOST swings SCALE points for 10 s, and LEVITATE is worth a 30-point climb and can complete FACE THE BOSS.
+- **Feeding the robots:** HUMAN PLAYERS feed CUBES through the PORTALS in the far corners and the RETURN above the EXCHANGE. Both openings are 14 in. square, 20 in. above the carpet.
+- Feeding and handling CUBES is allowed only in TELEOP (A05, H13).

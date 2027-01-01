@@ -1,0 +1,7 @@
+- **Scoring:** possible, but not the main route. In TELEOP a HUMAN PLAYER may throw a RINGER or SPOILER over the wall "onto the RACK" (G48). There are no separate points: the tube counts through the leg it hangs on.
+- **Feeding the robots (G48):** HUMAN PLAYERS control 9 RINGERS and 2 SPOILERS per alliance, and only they may put tubes onto the field, in these ways:
+  - Placing a tube in the CHUTE, where bungee cords hold it for a robot to grab.
+  - Passing it through the CHUTE to the floor.
+  - Throwing it over the top of the 78 in. wall to a robot or the field.
+- **CHUTE size:** about 31 in. tall x 9 in. wide, one at each side of the wall. Tubes are held on edge. The manual text does not give its height above the floor.
+- No tube may be handled or entered during AUTO (G46, G47: 10-point penalty). Robots cannot pass tubes back through the CHUTE (G23).

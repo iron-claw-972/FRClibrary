@@ -1,0 +1,6 @@
+- **Scoring:** yes, but only in the corner goals. HUMAN PLAYERS may throw balls over the wall at a corner goal (G38), worth 1 point each when their alliance can score. The goals that count for them are at the far end of the 648 in. field.
+- They may not score in the center goal, even by bouncing a ball off a robot. That is a 5-point penalty (G27).
+- **Feeding the robots:** HUMAN PLAYERS are the only people who may put balls on the field. They can throw them to a robot or onto the floor for pickup (G38).
+- Throws go over the 78 in. tall wall from behind a line 48 in. back from it (G33, G38). There is no feeding chute, so a robot needs an open top hopper to catch a throw, or a floor intake.
+- They recover the balls the opponents have scored, from the center goal return and the two corner corrals, and throw them back in (G05, 3.4.2, 3.4.3).
+- No balls may be entered during AUTONOMOUS. Each violation is a 5-point penalty (G36).

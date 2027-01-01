@@ -1,0 +1,6 @@
+- **Scoring:** HUMAN PLAYERS do not score points themselves - all scoring is by ROBOTS.
+- **Feeding the robots:** HUMAN PLAYERS feed both pieces through the 2 LOADING STATIONS at the ends of their ALLIANCE WALL.
+  - A HATCH PANEL is pushed through a round hole and hangs on the wall with its center 19 in. above the carpet, held by brushes until a robot takes it.
+  - CARGO is dropped in a chute and falls out of a 14.25 in. square hole 37 in. above the carpet, so robots can catch it or pick it up from the floor.
+- LOADING STATIONS are the only legal way to feed pieces (H7). One HATCH PANEL is already loaded in each station at the start.
+- Fast, well-timed feeding matters because every cycle carries only one piece.

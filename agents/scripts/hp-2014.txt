@@ -1,0 +1,5 @@
+- **Scoring:** no. HUMAN PLAYERS do not score points themselves; a BALL thrown into a GOAL by a person does not count (3.1.4, Q&A Q78). They also cannot earn an ASSIST or a CATCH.
+- **Starting each CYCLE:** the BALL is taken from the PEDESTAL only when it is lit in the alliance color (G35, TECHNICAL FOUL). Fast hand-offs save CYCLE time.
+- **Feeding the robots:** the BALL must enter from the side of the FIELD, over the 20 in. tall GUARDRAIL (G37). It must first touch a robot or the carpet on the DRIVERS' end before crossing the TRUSS (G36). Both are TECHNICAL FOULS.
+- **Returning BALLS:** a BALL that leaves the FIELD goes to the nearest HUMAN PLAYER of its alliance, and the points and ASSISTS already earned still apply. Robots may also pass the BALL to a HUMAN PLAYER, who may pass it back to a robot (G11, Q&A).
+- **Main risk:** touching a robot, or a BALL that is still touching a robot, is a TECHNICAL FOUL (G41). The robot intake should accept a tossed or dropped BALL.

@@ -1,0 +1,5 @@
+{
+ "note": "No Statbotics EPA data for 2026 is published in the public archive yet (v3 CSV export and site team_years object end at 2025). The Statbotics 2026 game data object is at storage.googleapis.com/site_v1/team_years/2026 (field/career metadata, no 2026 EPA).",
+ "status": "pending",
+ "collected": "2026-12-30"
+}

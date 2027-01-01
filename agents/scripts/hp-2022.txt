@@ -1,0 +1,6 @@
+- **Scoring:** yes, but only in AUTO. HUMAN PLAYERS in the TERMINAL AREAS may throw their alliance's CARGO into the HUB for the normal AUTO points: 4 in the UPPER HUB, 2 in the LOWER HUB (Section 6.2, H404).
+- Each alliance starts with 1 CARGO in its near TERMINAL for this throw. A made shot also counts toward the QUINTET and the CARGO BONUS.
+- In TELEOP they may not throw over the TERMINAL. CARGO may enter only through the GUARD (H504, Q&A 74).
+- **Feeding the robots:** in TELEOP, HUMAN PLAYERS push CARGO through the GUARD, a slot 9.75 in. tall and 50 in. above the carpet. It rolls down the CHUTE, whose field-side edge is 43 in. above the carpet. They may also feed their own robots during AUTO (H403).
+- **Robots can return CARGO:** each TERMINAL has 5 floor openings, 17.25 in. wide and 12 in. tall, behind a 2.75 in. tall ramp.
+- HUMAN PLAYERS may handle only their own alliance's CARGO (H505) and may not feed opponent robots (H506).

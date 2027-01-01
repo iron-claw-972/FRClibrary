@@ -1,0 +1,8 @@
+- **Scoring:** no. HUMAN PLAYERS do not score points themselves, and they may not throw TETRAS (G23). Robots do all the scoring, apart from bonus TETRAS placed by field attendants.
+- **Feeding the robots (G13):** each HUMAN PLAYER may hand-load a TETRA onto their own team's robot in a manual LOADING ZONE, only after AUTO.
+- **Loading sequence:** the robot runs only while its HUMAN PLAYER stands on a pressure pad (G08), so loading takes these steps:
+  - The robot enters the LOADING ZONE, and the HUMAN PLAYER steps off the pad, which disables it.
+  - The HUMAN PLAYER places the TETRA on or in the robot, standing fully in the 48 in. square loading box (G27) and without touching the robot (S07).
+  - The HUMAN PLAYER returns to the pad, and the robot runs again.
+- **Design effect (interpretation):** the gripper must accept and hold an 8.5 lbs TETRA while the robot is disabled, across a 20 in. guardrail. A fast pickup from the automated side avoids this dead time.
+- **Penalties:** 10 points for loading a robot outside the zone or setting a TETRA on the carpet inside the field (G13), and 30 points for leaving the pad during AUTO (G29).

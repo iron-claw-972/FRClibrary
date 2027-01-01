@@ -1,0 +1,6 @@
+- **Scoring:** yes, with LITTER. A noodle thrown over the ALLIANCE WALL that ends on the opponent's side is worth 4 points if the opponent leaves it unscored. Robots may not do this (G24).
+- The opponent can cancel the 4 points by moving the noodle into their own LANDFILL ZONE (1 point for them) or into a scored CONTAINER (6 points for them).
+- Throwing is allowed only in TELEOP and must stop before the last 20 seconds (G33). FOUL per LITTER.
+- **Feeding TOTES:** up to 30 gray TOTES per alliance go in through two TOTE CHUTES, one at each end of the ALLIANCE WALL (G34). The TOTE slides down a 22 degree ramp when the CHUTE DOOR is lifted. The door may not be operated in AUTO (G19, Q&A).
+- One person works each station at a time, and may not touch the TOTE and the CHUTE DOOR at the same time (G5, G6). This sets the feeding pace.
+- **Feeding LITTER:** noodles go through the LITTER CHUTE above the TOTE CHUTE, in TELEOP only. A person may put LITTER straight into a CONTAINER held by a robot, through the chute or over the wall (Q404).

@@ -1,0 +1,5 @@
+- **Scoring:** no. Humans do not score points in 2008, and no team member may touch a TRACKBALL during the MATCH (G50, PENALTY).
+- **Feeding the robots:** none. There is no loading station; robots take TRACKBALLS from the OVERPASS and the floor.
+- **ROBOCOACH signalling:** the human role this season is one ROBOCOACH per team, who can send signals to the robot from a corner ROBOCOACH STATION, for example with an infrared TV remote.
+- Each robot may react to at most 4 different commands (G01), and each command must always trigger the same action ([Team Update 3](official/2008-team-updates.pdf)).
+- This can help in HYBRID, for example by telling the robot where its ball was placed at random. Signalling may continue in TELEOPERATED (G02).

@@ -1,0 +1,7 @@
+- **Scoring:** no. A piece counts only when a robot hangs it, so all points come from robots and MINIBOTS.
+- **Feeding the robots:** two of the three HUMAN PLAYERS on each alliance are FEEDERS. They stand at the opponent's end of the field, at the ends of their own alliance's LANES, and enter LOGO PIECES in two ways (G57):
+  - Through the FEEDING SLOT to a waiting robot. The slot is about 35 in. wide and 10 in. tall, centered 45 in. above the floor.
+  - By throwing them over the top of the FEEDER STATION wall, which is 78 in. high. Robots can then pick them up from the floor closer to their grids. Throwing around the side of the wall is a PENALTY.
+- Feeding is allowed only in TELEOP; touching a piece in AUTO is a PENALTY (G13).
+- FEEDERS may not throw pieces at the opponent's MINIBOTS or TOWERS (G24, PENALTY and RED CARD).
+- The third HUMAN PLAYER, the ANALYST, may not touch pieces (G58). The ANALYST can signal to the FEEDERS which piece is needed, using non-powered devices (T25).

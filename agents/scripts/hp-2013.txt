@@ -1,0 +1,5 @@
+- **Scoring:** yes, in the last 30 seconds only. The human player, called the FEEDER, may throw the alliance's colored DISCS over the FEEDER STATIONS (G35). Each alliance has 6.
+- Thrown colored DISCS that land in the alliance's own LOW, MIDDLE or HIGH GOAL count for the normal 1, 2 or 3 points (Q&A Q532). In the PYRAMID GOAL each is worth 5, so 6 DISCS could give up to 30 points. The throw is long, because the PYRAMID and GOALS are at the far end of the field.
+- White DISCS may not be thrown. The original rule allowed it, but the team update of 2013-02-19 limited throws to Red and Blue DISCS for safety.
+- **Feeding the robots:** FEEDERS pass DISCS of any color through FEEDER SLOTS during TELEOP, never in AUTO. Each alliance starts with 45 White and 6 colored DISCS in its station.
+- **Feeder openings:** each alliance has 3 FEEDER STATIONS (a pair in front of its LOADING ZONE and a single one in the other corner). Each has three slots, 12 in. wide x 3 in. high, with bottom edges 22, 42 and 62 in. above the carpet. Slides at 30 degrees lead into the slots.

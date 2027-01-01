@@ -1,0 +1,8 @@
+- **Scoring:** yes, directly. The human players (PAYLOAD SPECIALISTS, one per team) can throw balls into opposing TRAILERS for the same points as a robot: 2 for a MOON ROCK or EMPTY CELL, 15 for a SUPER CELL (G20, G23, G24).
+- **Supply:** each starts with 13 to 20 MOON ROCKS, depending on how many their robot preloads (G11). They may throw at any time, including AUTO (G40).
+- **Positions:** each alliance has two FUELING STATIONS in the corners and one OUTPOST at midfield. Each opposing TRAILER starts right in front of one of them (G10 layout), so a robot that does not move off quickly is an easy target.
+- **What each position can throw:**
+  - FUELING STATION: MOON ROCKS, EMPTY CELLS and, in the last 20 s, SUPER CELLS, over the 78 in. wall. MOON ROCKS and SUPER CELLS may also go through the FUELING PORT.
+  - OUTPOST: MOON ROCKS over or through the 48 in. shield. EMPTY CELLS only through its port.
+- **Feeding the robots:** the OUTPOST human player hands EMPTY CELLS to a robot through the port. Robots bring them to a FUELING STATION to unlock SUPER CELLS.
+- **Getting balls back:** robots may return MOON ROCKS and EMPTY CELLS through the FUELING PORT or the OUTPOST port only. Tongs are required to lift balls from the floor (G40).

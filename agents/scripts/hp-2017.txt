@@ -1,0 +1,5 @@
+- **Scoring:** HUMAN PLAYERS do not score FUEL or GEARS directly, but the PILOTS are essential to scoring. A PILOT on the AIRSHIP raises each GEAR on the LIFT, installs it, and turns the CRANK 3 full rotations to start ROTORS 2, 3 and 4 (H14). No ROTOR points are possible without them.
+- PILOTS also release the ROPES in the last 30 seconds (H11), which makes the climb possible. They may use the reserve GEAR only after AUTO (A05).
+- **Feeding the robots:** HUMAN PLAYERS feed GEARS and FUEL through the Return LOADING STATION and FUEL through the Overflow LOADING STATION. The openings are 25 in. above the carpet and 7.5 in. tall.
+- Feeding is allowed only in TELEOP (H08).
+- FUEL scored in the BOILER returns to the HUMAN PLAYERS in bins, so it can be fed again.

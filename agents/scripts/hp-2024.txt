@@ -1,0 +1,5 @@
+- HUMAN PLAYERS score points in their SPEAKER by pressing the AMP button: once 2 NOTES have passed through the AMP, the HUMAN PLAYER may AMPLIFY the SPEAKER for 10 seconds (or until 4 NOTES are scored) - each AMPLIFIED SPEAKER NOTE is worth 5 points. They also press the Coopertition button in the first 45 s of TELEOP; a NOTE used for Coopertition no longer counts toward AMPLIFICATION.
+- They SPOTLIGHT ROBOTS by scoring a HIGH NOTE on a MICROPHONE in the last 20 s of the MATCH - a HIGH NOTE entered only in front of the COACH LINE (G430) increases the endgame points of the ONSTAGE robots paired with that MICROPHONE (ONSTAGE SPOTLIT = 4 points instead of 3). RISK: a HIGH NOTE entered earlier misses the MICROPHONE window.
+- They feed the FIELD with NOTES through the 2 SOURCEs (one per ALLIANCE; the SOURCE wall separates the SOURCE ZONE from the SOURCE AREA), the main robot supply of NOTES.
+- They can also shift scored NOTES away from the AMP exit to keep the AMP clear for scoring.
+- In PLAYOFFS the Coopertition button is unused.

@@ -1,0 +1,7 @@
+- **Scoring:** no. HUMAN PLAYERS do not score points themselves - all scoring is by ROBOTS.
+- **Feeding the robots:** HUMAN PLAYERS (or DRIVERS) put BOULDERS into their own SECRET PASSAGE, a protected lane 53.5 in. wide, in TELEOP only (G33). They use two kinds of opening:
+  - BRATTICE: 10.5 in. square hole, bottom edge 56 in. above the carpet, for a robot that catches from above.
+  - EMBRASURES: two 12 x 12 in. holes at floor level, for a floor intake.
+- **Where BOULDERS come from:** a scored BOULDER drops into the CORRAL behind the TOWER, so it goes to the defending alliance, which can feed it back to its own robots.
+- **Limit:** no more than 6 BOULDERS may stay in a CASTLE during TELEOP; extras must be put on the field at once (G34). Starving the opponent of BOULDERS is therefore limited.
+- **Spy:** one DRIVER or HUMAN PLAYER may start in the SPY BOX beside the opponent's CASTLE (G9) and signal to the drivers.

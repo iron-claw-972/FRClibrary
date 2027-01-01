@@ -1,0 +1,5 @@
+- **Scoring:** no. HUMAN PLAYERS do not score points themselves. All points come from robots.
+- They can save points: if BALLS jam in the GOAL, a HUMAN PLAYER may free them with the handle of the TRIDENT, and those freed before the counter stops still score (G17 note).
+- **Feeding the field:** scored BALLS drop into the CORRAL behind each GOAL. HUMAN PLAYERS lift them with the 72 in. TRIDENT onto the BALL RETURN, about 110 in. above the floor, and they roll over the TOWER into the MIDFIELD. No other way is allowed (G16).
+- **Time limit (G17):** 11 s to return a scored BALL, plus 4 s for each other BALL still waiting. Late BALLS cost 1 PENALTY, plus 1 more every 2 s. A fast scoring run therefore puts pressure on the HUMAN PLAYERS.
+- They also return BALLS during AUTO (G49).
